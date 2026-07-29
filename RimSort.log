@@ -1,0 +1,130 @@
+[WARNING][2026-07-29 11:08:56][3264][MainThread][__main__][<module>][216] : Non-Linux platform detected: using multiprocessing.freeze_support() & setting 'spawn' as MP method
+[INFO][2026-07-29 11:08:56][3264][MainThread][__main__][<module>][224] : Initializing RimSort application: v1.0.76
+[INFO][2026-07-29 11:08:56][3264][MainThread][language_controller][__init__][23] : Initializing LanguageController
+[INFO][2026-07-29 11:08:56][3264][MainThread][language_controller][_get_language_names_from_folder][51] : Found language: de_DE in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\locales
+[INFO][2026-07-29 11:08:56][3264][MainThread][language_controller][_get_language_names_from_folder][51] : Found language: en_US in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\locales
+[INFO][2026-07-29 11:08:56][3264][MainThread][language_controller][_get_language_names_from_folder][51] : Found language: es_ES in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\locales
+[INFO][2026-07-29 11:08:56][3264][MainThread][language_controller][_get_language_names_from_folder][51] : Found language: fr_FR in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\locales
+[INFO][2026-07-29 11:08:56][3264][MainThread][language_controller][_get_language_names_from_folder][51] : Found language: ja_JP in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\locales
+[INFO][2026-07-29 11:08:56][3264][MainThread][language_controller][_get_language_names_from_folder][51] : Found language: pt_BR in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\locales
+[INFO][2026-07-29 11:08:56][3264][MainThread][language_controller][_get_language_names_from_folder][51] : Found language: ru_RU in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\locales
+[INFO][2026-07-29 11:08:56][3264][MainThread][language_controller][_get_language_names_from_folder][51] : Found language: tr_TR in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\locales
+[INFO][2026-07-29 11:08:56][3264][MainThread][language_controller][_get_language_names_from_folder][51] : Found language: zh_CN in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\locales
+[INFO][2026-07-29 11:08:56][3264][MainThread][language_controller][_get_language_names_from_folder][51] : Found language: zh_TW in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\locales
+[INFO][2026-07-29 11:08:56][3264][MainThread][language_controller][_get_supported_languages][31] : Supported languages retrieved: {'ru_RU', 'es_ES', 'ja_JP', 'zh_CN', 'de_DE', 'zh_TW', 'tr_TR', 'en_US', 'pt_BR', 'fr_FR'}
+[INFO][2026-07-29 11:08:56][3264][MainThread][language_controller][__init__][27] : Supported languages: {'ru_RU', 'es_ES', 'ja_JP', 'zh_CN', 'de_DE', 'zh_TW', 'tr_TR', 'en_US', 'pt_BR', 'fr_FR'}
+[INFO][2026-07-29 11:08:56][3264][MainThread][theme_controller][__init__][23] : Initializing ThemeController
+[INFO][2026-07-29 11:08:56][3264][MainThread][theme_controller][_get_theme_names_from_folder][57] : Found theme with stylesheet in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\themes: Modern
+[INFO][2026-07-29 11:08:56][3264][MainThread][theme_controller][_get_theme_names_from_folder][57] : Found theme with stylesheet in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\themes: Nature
+[INFO][2026-07-29 11:08:56][3264][MainThread][theme_controller][_get_theme_names_from_folder][57] : Found theme with stylesheet in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\themes: RimPy
+[INFO][2026-07-29 11:08:56][3264][MainThread][theme_controller][_get_theme_names_from_folder][57] : Found theme with stylesheet in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\themes: SunSet
+[INFO][2026-07-29 11:08:56][3264][MainThread][theme_controller][_get_theme_names_from_folder][57] : Found theme with stylesheet in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\themes: Wood
+[INFO][2026-07-29 11:08:56][3264][MainThread][theme_controller][_get_supported_themes][39] : Supported themes retrieved: {'Modern', 'Wood', 'RimPy', 'SunSet', 'Nature'}
+[INFO][2026-07-29 11:08:56][3264][MainThread][theme_controller][__init__][26] : Supported themes: {'Modern', 'Wood', 'RimPy', 'SunSet', 'Nature'}
+[INFO][2026-07-29 11:08:56][3264][MainThread][language_controller][__init__][23] : Initializing LanguageController
+[INFO][2026-07-29 11:08:56][3264][MainThread][language_controller][_get_language_names_from_folder][51] : Found language: de_DE in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\locales
+[INFO][2026-07-29 11:08:56][3264][MainThread][language_controller][_get_language_names_from_folder][51] : Found language: en_US in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\locales
+[INFO][2026-07-29 11:08:56][3264][MainThread][language_controller][_get_language_names_from_folder][51] : Found language: es_ES in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\locales
+[INFO][2026-07-29 11:08:56][3264][MainThread][language_controller][_get_language_names_from_folder][51] : Found language: fr_FR in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\locales
+[INFO][2026-07-29 11:08:56][3264][MainThread][language_controller][_get_language_names_from_folder][51] : Found language: ja_JP in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\locales
+[INFO][2026-07-29 11:08:56][3264][MainThread][language_controller][_get_language_names_from_folder][51] : Found language: pt_BR in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\locales
+[INFO][2026-07-29 11:08:56][3264][MainThread][language_controller][_get_language_names_from_folder][51] : Found language: ru_RU in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\locales
+[INFO][2026-07-29 11:08:56][3264][MainThread][language_controller][_get_language_names_from_folder][51] : Found language: tr_TR in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\locales
+[INFO][2026-07-29 11:08:56][3264][MainThread][language_controller][_get_language_names_from_folder][51] : Found language: zh_CN in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\locales
+[INFO][2026-07-29 11:08:56][3264][MainThread][language_controller][_get_language_names_from_folder][51] : Found language: zh_TW in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\locales
+[INFO][2026-07-29 11:08:56][3264][MainThread][language_controller][_get_supported_languages][31] : Supported languages retrieved: {'ru_RU', 'es_ES', 'ja_JP', 'zh_CN', 'de_DE', 'zh_TW', 'tr_TR', 'en_US', 'pt_BR', 'fr_FR'}
+[INFO][2026-07-29 11:08:56][3264][MainThread][language_controller][__init__][27] : Supported languages: {'ru_RU', 'es_ES', 'ja_JP', 'zh_CN', 'de_DE', 'zh_TW', 'tr_TR', 'en_US', 'pt_BR', 'fr_FR'}
+[INFO][2026-07-29 11:08:56][3264][MainThread][theme_controller][_get_theme_names_from_folder][57] : Found theme with stylesheet in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\themes: Modern
+[INFO][2026-07-29 11:08:56][3264][MainThread][theme_controller][_get_theme_names_from_folder][57] : Found theme with stylesheet in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\themes: Nature
+[INFO][2026-07-29 11:08:56][3264][MainThread][theme_controller][_get_theme_names_from_folder][57] : Found theme with stylesheet in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\themes: RimPy
+[INFO][2026-07-29 11:08:56][3264][MainThread][theme_controller][_get_theme_names_from_folder][57] : Found theme with stylesheet in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\themes: SunSet
+[INFO][2026-07-29 11:08:56][3264][MainThread][theme_controller][_get_theme_names_from_folder][57] : Found theme with stylesheet in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\themes: Wood
+[INFO][2026-07-29 11:08:56][3264][MainThread][theme_controller][_get_supported_themes][39] : Supported themes retrieved: {'Modern', 'Wood', 'RimPy', 'SunSet', 'Nature'}
+[INFO][2026-07-29 11:08:56][3264][MainThread][settings_controller][_load_settings][318] : Attempting to load settings from settings file
+[INFO][2026-07-29 11:08:56][3264][MainThread][theme_controller][__init__][23] : Initializing ThemeController
+[INFO][2026-07-29 11:08:56][3264][MainThread][theme_controller][_get_theme_names_from_folder][57] : Found theme with stylesheet in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\themes: Modern
+[INFO][2026-07-29 11:08:56][3264][MainThread][theme_controller][_get_theme_names_from_folder][57] : Found theme with stylesheet in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\themes: Nature
+[INFO][2026-07-29 11:08:56][3264][MainThread][theme_controller][_get_theme_names_from_folder][57] : Found theme with stylesheet in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\themes: RimPy
+[INFO][2026-07-29 11:08:56][3264][MainThread][theme_controller][_get_theme_names_from_folder][57] : Found theme with stylesheet in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\themes: SunSet
+[INFO][2026-07-29 11:08:56][3264][MainThread][theme_controller][_get_theme_names_from_folder][57] : Found theme with stylesheet in C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\themes: Wood
+[INFO][2026-07-29 11:08:56][3264][MainThread][theme_controller][_get_supported_themes][39] : Supported themes retrieved: {'Modern', 'Wood', 'RimPy', 'SunSet', 'Nature'}
+[INFO][2026-07-29 11:08:56][3264][MainThread][theme_controller][__init__][26] : Supported themes: {'Modern', 'Wood', 'RimPy', 'SunSet', 'Nature'}
+[INFO][2026-07-29 11:09:00][3264][MainThread][theme_controller][load_theme][76] : Loading theme: RimPy
+[INFO][2026-07-29 11:09:00][3264][MainThread][theme_controller][get_theme_stylesheet_path][114] : Searching for stylesheet for theme: RimPy
+[INFO][2026-07-29 11:09:00][3264][MainThread][theme_controller][get_theme_stylesheet_path][119] : Found stylesheet for theme 'RimPy' at: C:\Users\...\Downloads\RimSort-v1.0.76-Windows_x86_64\RimSort\themes\RimPy\style.qss
+[INFO][2026-07-29 11:09:00][3264][MainThread][theme_controller][apply_selected_theme][149] : Applied theme: RimPy
+[INFO][2026-07-29 11:09:00][3264][MainThread][metadata][__init__][88] : Initializing MetadataManager
+[INFO][2026-07-29 11:09:00][3264][MainThread][main_window][__init__][75] : Initializing MainWindow
+[INFO][2026-07-29 11:09:00][3264][MainThread][main_content_panel][__init__][284] : Finished MainContent initialization
+[INFO][2026-07-29 11:09:00][3264][MainThread][status_panel][__init__][18] : Initializing Status
+[INFO][2026-07-29 11:09:01][3264][MainThread][main_window][_launch_main_window][251] : Main window started with launch state: maximized
+[INFO][2026-07-29 11:09:01][3264][MainThread][main_content_panel][check_if_essential_paths_are_set][317] : Essential paths set!
+[WARNING][2026-07-29 11:09:01][3264][Dummy-1][metadata][refresh_cache][1172] : Refreshing metadata cache...
+[WARNING][2026-07-29 11:09:01][3264][Dummy-1][acf_utils][load_acf_from_path][58] : ACF file not found: appworkshop_294100.acf
+[WARNING][2026-07-29 11:09:01][3264][Dummy-1][acf_utils][refresh_acf_metadata][99] : Failed to load Steam client ACF data
+[WARNING][2026-07-29 11:09:01][3264][Dummy-1][acf_utils][load_acf_from_path][58] : ACF file not found: C:\Users\...\AppData\Local\RimSort\instances\Default\steam\steamapps\workshop\appworkshop_294100.acf
+[WARNING][2026-07-29 11:09:01][3264][Dummy-1][acf_utils][refresh_acf_metadata][110] : Failed to load SteamCMD ACF data
+[INFO][2026-07-29 11:09:01][3264][Dummy-1][metadata][__read_game_version][158] : Retrieved game version from Version.txt: 1.6.4633 rev1245
+[INFO][2026-07-29 11:09:01][3264][Dummy-1][metadata][__refresh_external_metadata][180] : Starting external metadata refresh...
+[INFO][2026-07-29 11:09:01][3264][ThreadPoolExecutor-0_0][external_metadata_loaders][_load_user_rules][131] : Loading userRules.json
+[INFO][2026-07-29 11:09:01][3264][ThreadPoolExecutor-0_1][external_metadata_loaders][_load_metadata_by_source][123] : steamDB.json metadata disabled by user.
+[INFO][2026-07-29 11:09:01][3264][ThreadPoolExecutor-0_1][external_metadata_loaders][_load_metadata_by_source][123] : communityRules.json metadata disabled by user.
+[INFO][2026-07-29 11:09:01][3264][ThreadPoolExecutor-0_2][external_metadata_loaders][_load_metadata_by_source][123] : ModIdsToFix.xml metadata disabled by user.
+[INFO][2026-07-29 11:09:01][3264][ThreadPoolExecutor-0_1][external_metadata_loaders][_load_metadata_by_source][123] : replacements.json.gz metadata disabled by user.
+[INFO][2026-07-29 11:09:01][3264][ThreadPoolExecutor-0_0][external_metadata_loaders][_load_user_rules][146] : Loaded 0 additional sorting rules from User Rules
+[INFO][2026-07-29 11:09:01][3264][Dummy-1][metadata][__refresh_external_metadata][211] : External metadata refresh completed (5/5 loaders successful)
+[INFO][2026-07-29 11:09:01][3264][Dummy-1][metadata][process_data_source_folder][367] : Querying expansion from path: C:\GOG Games\RimWorld\Data
+[INFO][2026-07-29 11:09:01][3264][Dummy-1][metadata][process_data_source_folder][367] : Querying local from path: C:\GOG Games\RimWorld\Mods
+[INFO][2026-07-29 11:09:02][3264][Dummy-1][metadata][compile_metadata][488] : Started compiling metadata for 137 mods
+[INFO][2026-07-29 11:09:02][3264][Dummy-1][metadata][compile_metadata][491] : Started compiling metadata from About.xml
+[INFO][2026-07-29 11:09:02][3264][Dummy-1][metadata][compile_metadata][799] : Finished adding dependencies through About.xml information
+[INFO][2026-07-29 11:09:02][3264][Dummy-1][metadata][log_deps_order_info][2016] : Total number of loadTheseBefore rules: 217
+[INFO][2026-07-29 11:09:02][3264][Dummy-1][metadata][log_deps_order_info][2017] : Total number of loadTheseAfter rules: 217
+[INFO][2026-07-29 11:09:02][3264][Dummy-1][metadata][log_deps_order_info][2018] : Total number of dependencies: 123
+[INFO][2026-07-29 11:09:02][3264][Dummy-1][metadata][log_deps_order_info][2019] : Total number of incompatibilities: 0
+[INFO][2026-07-29 11:09:02][3264][Dummy-1][metadata][compile_metadata][849] : No Steam database supplied from external metadata. skipping.
+[INFO][2026-07-29 11:09:02][3264][Dummy-1][metadata][compile_metadata][916] : No Community Rules database supplied from external metadata. skipping.
+[INFO][2026-07-29 11:09:02][3264][Dummy-1][metadata][compile_metadata][984] : No User Rules database supplied from external metadata. skipping.
+[INFO][2026-07-29 11:09:02][3264][Dummy-1][metadata][compile_metadata][992] : Finished compiling internal metadata with external metadata
+[INFO][2026-07-29 11:09:03][3264][MainThread][main_content_panel][__repopulate_lists][640] : Repopulating mod lists
+[INFO][2026-07-29 11:09:03][3264][MainThread][metadata][get_mods_from_list][1934] : Retrieving active mods from RimWorld mod list: C:\Users\...\AppData\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\Config\ModsConfig.xml
+[INFO][2026-07-29 11:09:03][3264][MainThread][schema][validate_rimworld_mods_list][47] : Validated XML formatting (RimWorld Config/ModsConfig.xml)
+[INFO][2026-07-29 11:09:03][3264][MainThread][metadata][get_mods_from_list][1941] : Generating active mod list
+[INFO][2026-07-29 11:09:03][3264][MainThread][metadata][get_mods_from_list][2005] : Generating inactive mod list
+[INFO][2026-07-29 11:09:03][3264][MainThread][metadata][get_mods_from_list][2007] : # active mods: 6
+[INFO][2026-07-29 11:09:03][3264][MainThread][metadata][get_mods_from_list][2008] : # inactive mods: 131
+[INFO][2026-07-29 11:09:03][3264][MainThread][metadata][get_mods_from_list][2009] : # duplicate mods: 0
+[INFO][2026-07-29 11:09:03][3264][MainThread][metadata][get_mods_from_list][2010] : # missing mods: 0
+[INFO][2026-07-29 11:09:03][3264][MainThread][main_content_panel][__repopulate_lists][660] : Caching initial active/inactive mod lists
+[INFO][2026-07-29 11:09:03][3264][MainThread][main_content_panel][_insert_data_into_lists][464] : Inserting mod data into active [6] and inactive [131] mod lists
+[INFO][2026-07-29 11:09:03][3264][MainThread][mods_panel][recreate_mod_list][2651] : Internally recreating active mod list
+[INFO][2026-07-29 11:09:03][3264][MainThread][mods_panel][mod_list_updated][3527] : Active mod count changed to: 6
+[INFO][2026-07-29 11:09:03][3264][MainThread][mods_panel][recalculate_internal_errors_warnings][2354] : Recalculating Active list errors / warnings
+[INFO][2026-07-29 11:09:03][3264][MainThread][mods_panel][recalculate_internal_errors_warnings][2545] : Finished recalculating Active list errors and warnings
+[INFO][2026-07-29 11:09:03][3264][MainThread][mods_panel][recreate_mod_list][2651] : Internally recreating inactive mod list
+[INFO][2026-07-29 11:09:04][3264][MainThread][mods_panel][mod_list_updated][3527] : Inactive mod count changed to: 131
+[INFO][2026-07-29 11:09:04][3264][MainThread][mods_panel][recalculate_internal_errors_warnings][2354] : Recalculating Inactive list errors / warnings
+[INFO][2026-07-29 11:09:04][3264][MainThread][mods_panel][recalculate_internal_errors_warnings][2545] : Finished recalculating Inactive list errors and warnings
+[INFO][2026-07-29 11:09:04][3264][MainThread][main_content_panel][_insert_data_into_lists][482] : Finished inserting mod data into active [6] and inactive [131] mod lists
+[INFO][2026-07-29 11:09:04][3264][MainThread][main_content_panel][__duplicate_mods_prompt][507] : No duplicate mods found. Skipping...
+[INFO][2026-07-29 11:09:04][3264][MainThread][main_content_panel][__missing_mods_prompt][527] : No missing mods found. Skipping...
+[INFO][2026-07-29 11:09:04][3264][MainThread][main_content_panel][__check_and_warn_missing_mod_properties][592] : Found 0 mod(s) with missing Package ID and 2 mod(s) with missing Publish Field ID. Opening MissingModPropertiesPanel...
+[INFO][2026-07-29 11:09:04][3264][MainThread][main_content_panel][_do_refresh][781] : User preference is not configured to check Workshop mod for updates. Skipping..
+[WARNING][2026-07-29 11:09:04][3264][MainThread][acf_log_reader][_populate_from_metadata][330] : Populating ACF Log Reader
+[INFO][2026-07-29 11:09:04][3264][MainThread][acf_log_reader][_populate_from_metadata][351] : ACF Log Reader: Populating with 0 entries
+[INFO][2026-07-29 11:09:04][3264][MainThread][acf_log_reader][_populate_from_metadata][358] : ACF Log Reader: PFID map built in 0.000s
+[INFO][2026-07-29 11:09:04][3264][MainThread][acf_log_reader][_populate_from_metadata][370] : ACF Log Reader: Added 0 rows in 0.000s
+[INFO][2026-07-29 11:09:04][3264][MainThread][acf_log_reader][_populate_from_metadata][376] : ACF Log Reader: Population completed in 0.001s
+[INFO][2026-07-29 11:09:05][3264][MainThread][main_window][initialize_watchdog][959] : Initializing watchdog FS Observer
+[INFO][2026-07-29 11:09:05][3264][MainThread][watchdog][__init__][42] : Initializing WatchdogHandler
+[INFO][2026-07-29 11:09:05][3264][MainThread][update_utils][do_check_for_update][507] : Starting update check process...
+[INFO][2026-07-29 11:09:06][3264][MainThread][update_utils][_fetch_and_compare_versions][578] : Current RimSort version: v1.0.76
+[INFO][2026-07-29 11:09:06][3264][MainThread][update_utils][_fetch_and_compare_versions][581] : Fetching latest release information from GitHub API...
+[INFO][2026-07-29 11:09:08][3264][MainThread][update_utils][_fetch_and_compare_versions][591] : Latest RimSort version: 1.10.1
+[INFO][2026-07-29 11:09:08][3264][MainThread][update_utils][_fetch_and_compare_versions][592] : Update available: v1.10.1 (1.10.1)
+[INFO][2026-07-29 11:09:08][3264][MainThread][dialogue][show_dialogue_conditional][72] : Showing dialogue box with input: [RimSort update found], [An update to RimSort has been released: v1.10.1], [You are running RimSort v1.0.76
+Do you want to update now?] [None] BTN OVERRIDES: [None]
+[INFO][2026-07-29 11:09:48][3264][MainThread][update_utils][do_check_for_update][517] : No update available or update declined by user
+[INFO][2026-07-29 11:09:58][3264][MainThread][main_content_panel][_do_open_rimsort_logs_directory][1518] : Opening RimSort logs directory: C:\Users\...\AppData\Local\RimSort\Logs
+[INFO][2026-07-29 11:09:58][3264][MainThread][generic][platform_specific_open][528] : USER ACTION: opening C:\Users\...\AppData\Local\RimSort\Logs
+[INFO][2026-07-29 11:09:58][3264][MainThread][generic][platform_specific_open][538] : Opening C:\Users\...\AppData\Local\RimSort\Logs with startfile on Windows
